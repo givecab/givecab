@@ -2,7 +2,7 @@
 
 Vivo en Córdoba, Argentina, y curso tercer año de Ingeniería en Sistemas de Información en la UTN. Me ocupo del producto entero: base de datos, API, web y app móvil.
 
-**[Ver mi portfolio](https://givecab.github.io)** · **[Portfolio in English](https://givecab.github.io/en/)**
+**[Ver mi portfolio](https://givecab.github.io)** · **[Portfolio in English](https://givecab.github.io/en/)** · **[lautarovargasmaronna@gmail.com](mailto:lautarovargasmaronna@gmail.com)**
 
 ## Proyectos principales
 
@@ -21,6 +21,14 @@ Monitoreo, siembra y cosecha registrados en el lote, con recorrido GPS y fotos, 
 - **Rol:** responsable técnico, en un equipo de dos desarrolladores
 - **Estado:** app en uso en ISA Agronomía; panel en desarrollo
 - **Tecnologías:** React Native, SQLite, NestJS, GraphQL, PostGIS, Cloudflare Workers
+
+### OdontoAgenda
+
+Los turnos de un consultorio odontológico, compartidos entre el odontólogo y la secretaria, con recordatorios por WhatsApp.
+
+- **Rol:** único desarrollador
+- **Estado:** en producción, de uso privado
+- **Tecnologías:** Django, DRF, SQLite, React, TypeScript
 
 ## También hice
 
